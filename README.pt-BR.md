@@ -54,4 +54,4 @@ O notebook está em inglês. A base de dados foi fornecida pelo curso de Anális
 
 ## Sobre
 
-Projeto desenvolvido durante o curso de Análise de Dados da TripleTen e depois revisado e ampliado por Davi D Dalemole.
+Projeto desenvolvido durante o curso de Análise de Dados da TripleTen e depois revisado e ampliado por Davi Djaymes Dalemole.
