@@ -54,4 +54,4 @@ The dataset was provided by the TripleTen Data Analyst course and is not include
 
 ## About
 
-Project developed during the TripleTen Data Analyst course, later revised and extended by Davi D Dalemole.
+Project developed during the TripleTen Data Analyst course, later revised and extended by Davi Djaymes Dalemole.
